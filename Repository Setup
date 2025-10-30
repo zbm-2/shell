@@ -1,0 +1,4 @@
+git clone https://git.codecrafters.io/ff1107a63ab4ae74 codecrafters-shell-python
+cd codecrafters-shell-python
+git commit --allow-empty -m 'test'
+git push origin master
